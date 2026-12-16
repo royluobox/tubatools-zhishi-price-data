@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T09:58:41.865Z",
+  "generatedAt": "2026-12-16T12:57:41.896Z",
   "bytes": 15936055,
-  "sha256": "f7ca81ce530c6522423f4c06af49e72d6d58740422a169ebc1aa57bf45a8a8c8",
+  "sha256": "5c6c91a37115de81aa96a4a6973ef4671c10448ab5258989b0b056716c0121c3",
   "dayCount": 877,
   "latestDate": "2026-12-16",
   "gpuModels": 38,
@@ -10,5 +10,5 @@
   "cpuRows": 11890,
   "attribution": "数据来源：B站UP主 芝士华莱士《显卡日报》（仅个人研究使用）",
   "source": "B站UP主 芝士华莱士《显卡日报》",
-  "updatedAt": "2026-12-16T10:21:46.319Z"
+  "updatedAt": "2026-12-16T12:58:24.227Z"
 }
