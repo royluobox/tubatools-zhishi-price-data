@@ -1,6 +1,6 @@
-# 图吧工具箱价格插件私有数据
+# 图吧工具箱价格插件数据
 
-本仓库是图吧工具箱「电脑配件价格走势」插件的**唯一价格数据源**，内容为 B站UP主 **芝士华莱士《显卡日报》** 视频价格表的 OCR 还原数据，仅用于个人研究，不再包含 ZOL、VRAMGlass、Frocloud 等来源。
+本仓库是图吧工具箱「电脑配件价格走势」插件的**唯一价格数据源**，内容为 B站UP主 **芝士华莱士《显卡日报》** 视频价格表的 OCR 还原数据，仅用于个人研究，不再包含 ZOL、VRAMGlass、Frocloud 等来源。仓库公开，插件无需 Token 即可匿名每日同步。
 
 ## 文件
 
@@ -29,10 +29,10 @@ dataset.json
 
 ## 插件读取方式
 
-插件使用配置的 GitHub Token 调用私有仓库 Contents API（`Accept: application/vnd.github.raw+json`）：
+插件匿名调用 GitHub Contents API（`Accept: application/vnd.github.raw+json`）读取本仓库，无需用户配置（可选 Token 仅用于提升配额）：
 
-1. 定期读取 `meta.json`；
-2. 与本机 `zhishi-dataset.meta` 的 SHA-256 / 生成时间对比；
+1. 启动后及之后每小时检查，距上次检查满 24 小时才真正访问；
+2. 读取 `meta.json`，与本机 `zhishi-dataset.meta` 的 SHA-256 / 生成时间对比；
 3. 发现变化时下载 `dataset.json`，校验署名与 SHA-256 后原子写入插件数据目录并热更新页面。
 
 ## 更新
