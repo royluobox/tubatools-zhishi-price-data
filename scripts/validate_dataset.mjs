@@ -38,30 +38,36 @@ if (meta.latestDate !== dates[dates.length - 1]) fail('meta.latestDate is not th
 
 const dateRe = /^\d{4}-\d{2}-\d{2}$/;
 const channelKeys = ['jd', 'taobao', 'pdd', 'xianyu'];
-const gpuModels = new Set();
-const cpuModels = new Set();
-let gpuRows = 0;
-let cpuRows = 0;
+const sets = { gpu: new Set(), cpu: new Set(), memory: new Set(), storage: new Set() };
+const rowsTotal = { gpu: 0, cpu: 0, memory: 0, storage: 0 };
 let cpuDays = 0;
+let memoryDays = 0;
 
 for (const date of dates) {
   if (!dateRe.test(date)) fail(`invalid date key ${date}`);
   const day = dataset.days[date];
   if (!day || typeof day !== 'object') fail(`invalid day ${date}`);
   if (!day.source || !day.source.bvid || !day.source.url) fail(`${date}: missing source bvid/url`);
-  const gpu = Array.isArray(day.gpu) ? day.gpu : [];
-  const cpu = Array.isArray(day.cpu) ? day.cpu : [];
-  if (gpu.length === 0 && cpu.length === 0) fail(`${date}: no gpu/cpu rows`);
-  if (cpu.length > 0) cpuDays++;
-  for (const [table, rows, modelSet] of [['gpu', gpu, gpuModels], ['cpu', cpu, cpuModels]]) {
+  const hasAny = ['gpu', 'cpu', 'memory', 'storage'].some(k => Array.isArray(day[k]) && day[k].length > 0);
+  if (!hasAny) fail(`${date}: no price rows`);
+  if (Array.isArray(day.cpu) && day.cpu.length > 0) cpuDays++;
+  if (Array.isArray(day.memory) && day.memory.length > 0) memoryDays++;
+
+  for (const table of ['gpu', 'cpu', 'memory', 'storage']) {
+    const rows = Array.isArray(day[table]) ? day[table] : [];
     const seen = new Set();
     for (const row of rows) {
       if (!row || !row.modelId || !row.model) fail(`${date} ${table}: missing model identity`);
       if (seen.has(row.modelId)) fail(`${date} ${table}: duplicate modelId ${row.modelId}`);
       seen.add(row.modelId);
-      modelSet.add(row.modelId);
-      if (!(Number(row.dayLow) > 0) || !(Number(row.histLow) > 0)) {
-        fail(`${date} ${table} ${row.modelId}: invalid dayLow/histLow`);
+      sets[table].add(row.modelId);
+      if (!(Number(row.dayLow) > 0)) fail(`${date} ${table} ${row.modelId}: invalid dayLow`);
+      if ((table === 'gpu' || table === 'cpu') && !(Number(row.histLow) > 0)) {
+        fail(`${date} ${table} ${row.modelId}: invalid histLow`);
+      }
+      if ((table === 'memory' || table === 'storage') && row.perGbPrice != null &&
+          !(Number.isFinite(Number(row.perGbPrice)) && Number(row.perGbPrice) >= 0)) {
+        fail(`${date} ${table} ${row.modelId}: invalid perGbPrice`);
       }
       if (!row.channels || typeof row.channels !== 'object') {
         fail(`${date} ${table} ${row.modelId}: missing channels`);
@@ -75,14 +81,23 @@ for (const date of dates) {
         if (ch.price == null && typeof ch.oos !== 'boolean') fail(`${date} ${table} ${row.modelId}: null ${key} quote without oos flag`);
       }
     }
+    rowsTotal[table] += rows.length;
   }
-  gpuRows += gpu.length;
-  cpuRows += cpu.length;
 }
 
-if (meta.gpuModels !== gpuModels.size) fail(`meta.gpuModels mismatch: ${meta.gpuModels} vs ${gpuModels.size}`);
-if (meta.cpuModels !== cpuModels.size) fail(`meta.cpuModels mismatch: ${meta.cpuModels} vs ${cpuModels.size}`);
-if (meta.gpuRows !== gpuRows) fail(`meta.gpuRows mismatch: ${meta.gpuRows} vs ${gpuRows}`);
-if (meta.cpuRows !== cpuRows) fail(`meta.cpuRows mismatch: ${meta.cpuRows} vs ${cpuRows}`);
+for (const table of ['gpu', 'cpu', 'memory', 'storage']) {
+  const cap = table[0].toUpperCase() + table.slice(1);
+  const expectedModels = meta[`${table}Models`];
+  const expectedRows = meta[`${table}Rows`];
+  if (expectedModels != null && expectedModels !== sets[table].size) {
+    fail(`meta.${table}Models mismatch: ${expectedModels} vs ${sets[table].size}`);
+  }
+  if (expectedRows != null && expectedRows !== rowsTotal[table]) {
+    fail(`meta.${table}Rows mismatch: ${expectedRows} vs ${rowsTotal[table]}`);
+  }
+}
 
-console.log(`OK dates=${dates.length} latest=${meta.latestDate} gpuModels=${gpuModels.size} cpuModels=${cpuModels.size} gpuRows=${gpuRows} cpuRows=${cpuRows} cpuDays=${cpuDays} sha256=${sha}`);
+console.log(`OK dates=${dates.length} latest=${meta.latestDate} ` +
+  `gpuModels=${sets.gpu.size} cpuModels=${sets.cpu.size} memoryModels=${sets.memory.size} storageModels=${sets.storage.size} ` +
+  `gpuRows=${rowsTotal.gpu} cpuRows=${rowsTotal.cpu} memoryRows=${rowsTotal.memory} storageRows=${rowsTotal.storage} ` +
+  `cpuDays=${cpuDays} memoryDays=${memoryDays} sha256=${sha}`);

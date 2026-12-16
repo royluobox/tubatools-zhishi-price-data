@@ -6,6 +6,7 @@
 
 - `dataset.json`：全量每日数据集，按 `YYYY-MM-DD` 存储 GPU / CPU 价格表。
 - `meta.json`：数据集元信息（生成时间、字节数、SHA-256、日期/型号/行数统计、来源署名），插件每日检查更新时先读取它。
+- `scripts/update-meta.mjs`：根据 `dataset.json` 自动重算并写入 `meta.json`。
 - `scripts/validate_dataset.mjs`：无依赖校验脚本，GitHub Actions 在推送时自动运行。
 
 ## 数据结构
@@ -19,10 +20,12 @@ dataset.json
     source             bvid / title / pubdate / url / attribution
     gpu[]              modelId, model, histLow, dayLow, msrp, tse, value, shopBrand, channels
     cpu[]              modelId, model, histLow, dayLow, shop, r23, channels
-    channels           jd / taobao / pdd / xianyu -> { price, delta, oos }
+    memory[]           自 2026-01-10 起：modelId, model, dayLow, refPrice, perGbPrice, shopBrand, channels
+    storage[]          自 2026-01-10 起：PCIe 3.0/4.0 SSD，字段同 memory[]
+    channels           gpu/cpu: jd / taobao / pdd / xianyu；memory/storage: taobao / pdd / xianyu -> { price, delta, oos }
 ```
 
-价格单位均为人民币元；`price: null` 且 `oos: true` 表示该渠道当天下架，`null` 且 `oos: false` 或缺少该渠道表示当天未识别到有效报价。旧版日报只有三个渠道且没有 `msrp` / `tse` / `xianyu`。
+价格单位均为人民币元；`price: null` 且 `oos: true` 表示该渠道当天下架，`null` 且 `oos: false` 或缺少该渠道表示当天未识别到有效报价。旧版日报只有三个渠道且没有 `msrp` / `tse` / `xianyu`。内存/固态表的 `refPrice` 为 24 年日常参考价，`perGbPrice` 为每 GB 单价。
 
 ## 插件读取方式
 
