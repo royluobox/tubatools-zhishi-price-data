@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-17T22:51:22.771Z",
-  "bytes": 17634583,
-  "sha256": "eca6edb4e31fb0607b6bc5aebfe17a854e32f2cc4a39cae9c6788dfc336c6749",
-  "dayCount": 880,
-  "latestDate": "2026-12-18",
+  "generatedAt": "2026-12-18T22:35:39.657Z",
+  "bytes": 17660101,
+  "sha256": "b8ddba2dbba4a93156e44edb32637aee706098102f212abd0c570af1cd028394",
+  "dayCount": 881,
+  "latestDate": "2026-12-19",
   "gpuModels": 38,
   "cpuModels": 32,
   "memoryModels": 6,
   "storageModels": 4,
-  "gpuRows": 15136,
-  "cpuRows": 11922,
-  "memoryRows": 1968,
-  "storageRows": 1312,
+  "gpuRows": 15152,
+  "cpuRows": 11938,
+  "memoryRows": 1974,
+  "storageRows": 1316,
   "attribution": "数据来源：B站UP主 芝士华莱士《显卡日报》（仅个人研究使用）",
   "source": "B站UP主 芝士华莱士《显卡日报》",
-  "updatedAt": "2026-12-17T22:52:05.178Z"
+  "updatedAt": "2026-12-18T22:36:14.634Z"
 }
