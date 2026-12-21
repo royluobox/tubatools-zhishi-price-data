@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:33:08.273Z",
+ "generatedAt": "2026-12-21T22:35:21.905Z",
  "attribution": "数据来源：B站UP主 芝士华莱士《显卡日报》（仅个人研究使用）",
  "note": "由视频画面 OCR 还原，价格单位人民币元；raw/ 中保留每帧原始识别文本。",
  "days": {
@@ -945745,6 +945745,1360 @@
     ],
     "ocrCalls": 16,
     "seconds": 27
+   }
+  },
+  "2026-12-22": {
+   "date": "2026-12-22",
+   "source": {
+    "bvid": "BV1U5SczxEUF",
+    "title": "机构预测明年内存将供过于求｜显卡日报12月22日",
+    "pubdate": 1797865200,
+    "url": "https://www.bilibili.com/video/BV1U5SczxEUF/",
+    "attribution": "B站UP主 芝士华莱士《显卡日报》"
+   },
+   "gpu": [
+    {
+     "modelId": "rtx-5090-d",
+     "model": "RTX 5090 D",
+     "histLow": 42469,
+     "dayLow": 17995,
+     "msrp": 16499,
+     "tse": 25485,
+     "value": 0.6,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": null,
+       "delta": null,
+       "oos": true
+      },
+      "taobao": {
+       "price": null,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": null,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 50000,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rtx-5090-d-v2",
+     "model": "RTX 5090 D V2",
+     "histLow": 29403,
+     "dayLow": 14498,
+     "msrp": 16499,
+     "tse": 25042,
+     "value": 0.85,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 41999,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 29403,
+       "delta": -96,
+       "oos": false
+      },
+      "pdd": {
+       "price": 29498,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 30549,
+       "delta": -650,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rtx-5080",
+     "model": "RTX 5080",
+     "histLow": 12980,
+     "dayLow": 7700,
+     "msrp": 8299,
+     "tse": 16066,
+     "value": 1.24,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 14699,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 12980,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 13298,
+       "delta": 99,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 13399,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rtx-5070-ti",
+     "model": "RTX 5070 Ti",
+     "histLow": 9748,
+     "dayLow": 5733,
+     "msrp": 6299,
+     "tse": 13485,
+     "value": 1.38,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 10697,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 9820,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 9888,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 9748,
+       "delta": -301,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rtx-5070",
+     "model": "RTX 5070",
+     "histLow": 6550,
+     "dayLow": 3958,
+     "msrp": 4599,
+     "tse": 10096,
+     "value": 1.54,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 7598,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 6699,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 6680,
+       "delta": 32,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 6550,
+       "delta": -149,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rtx-5060-ti-16g",
+     "model": "RTX 5060 Ti 16GB",
+     "histLow": 35399,
+     "dayLow": 2878,
+     "msrp": 3599,
+     "tse": 7136,
+     "value": 1.32,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 6449,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 5399,
+       "delta": -200,
+       "oos": false
+      },
+      "pdd": {
+       "price": 5599,
+       "delta": 4,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 5399,
+       "delta": -200,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rtx-5060-ti-8g",
+     "model": "RTX 5060 Ti 8GB",
+     "histLow": 3650,
+     "dayLow": 2528,
+     "msrp": 3199,
+     "tse": 7136,
+     "value": 1.96,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 4129,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 3699,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 3782,
+       "delta": 23,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 3650,
+       "delta": 1,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rtx-5060",
+     "model": "RTX 5060",
+     "histLow": 3219,
+     "dayLow": 2099,
+     "msrp": 2499,
+     "tse": 6529,
+     "value": 2.03,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 3666,
+       "delta": 247,
+       "oos": false
+      },
+      "taobao": {
+       "price": 3249,
+       "delta": -50,
+       "oos": false
+      },
+      "pdd": {
+       "price": 3269,
+       "delta": 20,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 3219,
+       "delta": 41,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rtx-5050",
+     "model": "RTX 5050",
+     "histLow": 2669,
+     "dayLow": 1603,
+     "msrp": 2099,
+     "tse": 4607,
+     "value": 1.73,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 3199,
+       "delta": 50,
+       "oos": false
+      },
+      "taobao": {
+       "price": 2700,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 2669,
+       "delta": 1,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 2679,
+       "delta": 100,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rx-9070-xt",
+     "model": "RX 9070 XT",
+     "histLow": 5905,
+     "dayLow": 3848,
+     "msrp": 4999,
+     "tse": 14120,
+     "value": 2.39,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 6924,
+       "delta": 175,
+       "oos": false
+      },
+      "taobao": {
+       "price": 6099,
+       "delta": 20,
+       "oos": false
+      },
+      "pdd": {
+       "price": 6199,
+       "delta": 44,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 5905,
+       "delta": -244,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rx-9070",
+     "model": "RX 9070",
+     "histLow": 5429,
+     "dayLow": 3551,
+     "msrp": 4499,
+     "tse": 12860,
+     "value": 2.37,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 6022,
+       "delta": 114,
+       "oos": false
+      },
+      "taobao": {
+       "price": 5498,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 5429,
+       "delta": -12,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 5539,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rx-9070-gre",
+     "model": "RX 9070 GRE",
+     "histLow": 4109,
+     "dayLow": 2899,
+     "msrp": 4199,
+     "tse": 10686,
+     "value": 2.6,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 5129,
+       "delta": 881,
+       "oos": false
+      },
+      "taobao": {
+       "price": 4198,
+       "delta": -101,
+       "oos": false
+      },
+      "pdd": {
+       "price": 4249,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 4109,
+       "delta": 10,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rx-9060-xt-16g",
+     "model": "RX 9060 XT 16GB",
+     "histLow": 3760,
+     "dayLow": 2195,
+     "msrp": 2899,
+     "tse": 7489,
+     "value": 1.99,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 5039,
+       "delta": 450,
+       "oos": false
+      },
+      "taobao": {
+       "price": 3760,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 3798,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 3799,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "rx-9060-xt-8g",
+     "model": "RX 9060 XT 8GB",
+     "histLow": 2700,
+     "dayLow": 1749,
+     "msrp": 2499,
+     "tse": 7234,
+     "value": 2.68,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": 3134,
+       "delta": -105,
+       "oos": false
+      },
+      "taobao": {
+       "price": 2899,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 2899,
+       "delta": -49,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 2700,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "arc-b580",
+     "model": "ARC B580",
+     "histLow": 2720,
+     "dayLow": 1505,
+     "msrp": 2049,
+     "tse": 7113,
+     "value": 2.62,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": null,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 2969,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 2899,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 2720,
+       "delta": 100,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "arc-b570",
+     "model": "ARC B570",
+     "histLow": 2019,
+     "dayLow": 1299,
+     "msrp": null,
+     "tse": null,
+     "value": null,
+     "shopBrand": null,
+     "channels": {
+      "jd": {
+       "price": null,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": null,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 2042,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 2019,
+       "delta": 100,
+       "oos": false
+      }
+     }
+    }
+   ],
+   "cpu": [
+    {
+     "modelId": "u7-270k-p",
+     "model": "U7-270K P",
+     "histLow": 1940,
+     "dayLow": 1829,
+     "shop": null,
+     "r23": 41558,
+     "channels": {
+      "jd": {
+       "price": 2119,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 1940,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 1988,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 2049,
+       "delta": 100,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "u7-265k-kf",
+     "model": "U7-265K/KF",
+     "histLow": 1507,
+     "dayLow": 1436,
+     "shop": null,
+     "r23": 36309,
+     "channels": {
+      "jd": {
+       "price": 1769,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 1507,
+       "delta": 42,
+       "oos": false
+      },
+      "pdd": {
+       "price": 1516,
+       "delta": 15,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 1579,
+       "delta": 100,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "u5-250k-kf-p",
+     "model": "U5-250K/KF P",
+     "histLow": 1175,
+     "dayLow": 1175,
+     "shop": null,
+     "r23": 32090,
+     "channels": {
+      "jd": {
+       "price": 1405,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 1175,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 1259,
+       "delta": -39,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 1349,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "u5-245k-kf",
+     "model": "U5-245K/KF",
+     "histLow": 897,
+     "dayLow": 892,
+     "shop": null,
+     "r23": 24935,
+     "channels": {
+      "jd": {
+       "price": 1095,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 897,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 999,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 969,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "i9-14900k-kf",
+     "model": "i9-14900K/KF",
+     "histLow": 2499,
+     "dayLow": 2435,
+     "shop": null,
+     "r23": 38497,
+     "channels": {
+      "jd": {
+       "price": 2909,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 2499,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 2656,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 2769,
+       "delta": 160,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "i7-14700k-kf",
+     "model": "i7-14700K/KF",
+     "histLow": 1830,
+     "dayLow": 1779,
+     "shop": null,
+     "r23": 34805,
+     "channels": {
+      "jd": {
+       "price": 2199,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 1830,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 1909,
+       "delta": -69,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 1969,
+       "delta": 100,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "i5-14600k-kf",
+     "model": "i5-14600K/KF",
+     "histLow": 1149,
+     "dayLow": 1045,
+     "shop": null,
+     "r23": 23983,
+     "channels": {
+      "jd": {
+       "price": 1319,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 1199,
+       "delta": 29,
+       "oos": false
+      },
+      "pdd": {
+       "price": 1199,
+       "delta": 20,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 1149,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "r9-9950x",
+     "model": "R9-9950X",
+     "histLow": 2699,
+     "dayLow": 2569,
+     "shop": null,
+     "r23": 42103,
+     "channels": {
+      "jd": {
+       "price": 3499,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 2699,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 2825,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 2769,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "r7-9700x",
+     "model": "R7-9700X",
+     "histLow": 1309,
+     "dayLow": 1273,
+     "shop": null,
+     "r23": 23190,
+     "channels": {
+      "jd": {
+       "price": 1569,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 1329,
+       "delta": 30,
+       "oos": false
+      },
+      "pdd": {
+       "price": 1309,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 1339,
+       "delta": 19,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "r5-9600x",
+     "model": "R5-9600X",
+     "histLow": 943,
+     "dayLow": 908,
+     "shop": null,
+     "r23": 16284,
+     "channels": {
+      "jd": {
+       "price": 1199,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 999,
+       "delta": -29,
+       "oos": false
+      },
+      "pdd": {
+       "price": 943,
+       "delta": -15,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 989,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "r5-9500f",
+     "model": "R5-9500F",
+     "histLow": 759,
+     "dayLow": 749,
+     "shop": null,
+     "r23": 15884,
+     "channels": {
+      "jd": {
+       "price": 949,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 830,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 765,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 759,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "r9-9950x3d",
+     "model": "R9-9950X3D",
+     "histLow": 3839,
+     "dayLow": 3650,
+     "shop": null,
+     "r23": 42377,
+     "channels": {
+      "jd": {
+       "price": 4599,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 3839,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 4023,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 4059,
+       "delta": 30,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "r7-9850x3d",
+     "model": "R7-9850X3D",
+     "histLow": 2609,
+     "dayLow": 2559,
+     "shop": null,
+     "r23": 23200,
+     "channels": {
+      "jd": {
+       "price": 3099,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 2669,
+       "delta": -30,
+       "oos": false
+      },
+      "pdd": {
+       "price": 2609,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 2769,
+       "delta": 100,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "r7-9800x3d",
+     "model": "R7-9800X3D",
+     "histLow": 2399,
+     "dayLow": 2265,
+     "shop": null,
+     "r23": 23157,
+     "channels": {
+      "jd": {
+       "price": 2879,
+       "delta": 80,
+       "oos": false
+      },
+      "taobao": {
+       "price": 2399,
+       "delta": 20,
+       "oos": false
+      },
+      "pdd": {
+       "price": 2399,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 2439,
+       "delta": 100,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "r7-7800x3d",
+     "model": "R7-7800X3D",
+     "histLow": 1619,
+     "dayLow": 1559,
+     "shop": null,
+     "r23": 17762,
+     "channels": {
+      "jd": {
+       "price": null,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 1645,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 1619,
+       "delta": 10,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 1669,
+       "delta": 90,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "r5-7500f",
+     "model": "R5-7500F",
+     "histLow": 550,
+     "dayLow": 550,
+     "shop": null,
+     "r23": 13686,
+     "channels": {
+      "jd": {
+       "price": null,
+       "delta": null,
+       "oos": false
+      },
+      "taobao": {
+       "price": 655,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 550,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 679,
+       "delta": null,
+       "oos": false
+      }
+     }
+    }
+   ],
+   "memory": [
+    {
+     "modelId": "ddr4-8g-x2",
+     "model": "DDR4 8G×2",
+     "dayLow": 350,
+     "refPrice": 180,
+     "perGbPrice": 21.88,
+     "shopBrand": "某音/金龙惠宇数码汇 金龙惠宇/白",
+     "channels": {
+      "taobao": {
+       "price": 369,
+       "delta": -16,
+       "oos": false
+      },
+      "pdd": {
+       "price": 350,
+       "delta": -2,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 350,
+       "delta": -2,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "ddr4-16g-x2",
+     "model": "DDR4 16G×2",
+     "dayLow": 712,
+     "refPrice": 260,
+     "perGbPrice": 22.25,
+     "shopBrand": "某音/金龙惠宇数码汇 金龙惠宇/白",
+     "channels": {
+      "taobao": {
+       "price": 769,
+       "delta": -40,
+       "oos": false
+      },
+      "pdd": {
+       "price": 712,
+       "delta": -2,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 712,
+       "delta": -2,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "ddr5-16g-x2",
+     "model": "DDR5 16G×2",
+     "dayLow": 1900,
+     "refPrice": 480,
+     "perGbPrice": 59.38,
+     "shopBrand": "某音/沂斓DIY电脑专营店 储奇/白",
+     "channels": {
+      "taobao": {
+       "price": 2246,
+       "delta": -102,
+       "oos": false
+      },
+      "pdd": {
+       "price": 2191,
+       "delta": -68,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 1900,
+       "delta": 100,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "ddr5-24g-x2",
+     "model": "DDR5 24G×2",
+     "dayLow": 3549,
+     "refPrice": 840,
+     "perGbPrice": 73.94,
+     "shopBrand": "某音/七彩虹鑫倍道专卖店 七彩虹/黑",
+     "channels": {
+      "taobao": {
+       "price": 3696,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 3699,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 3549,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "ddr5-32g-x2",
+     "model": "DDR5 32G×2",
+     "dayLow": 4513,
+     "refPrice": 1100,
+     "perGbPrice": 70.52,
+     "shopBrand": "某宝/挚科旗舰店 挚科/黑",
+     "channels": {
+      "taobao": {
+       "price": 4513,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 5149,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 4799,
+       "delta": -70,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "ddr5-48g-x2",
+     "model": "DDR5 48G×2",
+     "dayLow": 8599,
+     "refPrice": 1800,
+     "perGbPrice": 89.57,
+     "shopBrand": "某多/汉存存储官方旗舰店 汉存/白",
+     "channels": {
+      "taobao": {
+       "price": 9223,
+       "delta": -374,
+       "oos": false
+      },
+      "pdd": {
+       "price": 8599,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 9549,
+       "delta": -150,
+       "oos": false
+      }
+     }
+    }
+   ],
+   "storage": [
+    {
+     "modelId": "pcie3-1tb",
+     "model": "PCIe 3.0 1TB",
+     "dayLow": 697,
+     "refPrice": 320,
+     "perGbPrice": 0.681,
+     "shopBrand": "某多/极光硬件工作室 致态/PC005",
+     "channels": {
+      "taobao": {
+       "price": 699,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 697,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 740,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "pcie3-2tb",
+     "model": "PCIe 3.0 2TB",
+     "dayLow": 1340,
+     "refPrice": 600,
+     "perGbPrice": 0.654,
+     "shopBrand": "某音/翊存存储硬盘批发 致态/TIP5000",
+     "channels": {
+      "taobao": {
+       "price": 1359,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 1347,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 1340,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "pcie4-1tb",
+     "model": "PCIe 4.0 1TB",
+     "dayLow": 605,
+     "refPrice": 380,
+     "perGbPrice": 0.591,
+     "shopBrand": "某宝/安达硬盘直卖店 长存/PC300",
+     "channels": {
+      "taobao": {
+       "price": 605,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 649,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 703,
+       "delta": null,
+       "oos": false
+      }
+     }
+    },
+    {
+     "modelId": "pcie4-2tb",
+     "model": "PCIe 4.0 2TB",
+     "dayLow": 1359,
+     "refPrice": 720,
+     "perGbPrice": 0.664,
+     "shopBrand": "某多/西数数据存储SSD店 闪迪/SN3000",
+     "channels": {
+      "taobao": {
+       "price": 1399,
+       "delta": null,
+       "oos": false
+      },
+      "pdd": {
+       "price": 1359,
+       "delta": null,
+       "oos": false
+      },
+      "xianyu": {
+       "price": 1449,
+       "delta": null,
+       "oos": false
+      }
+     }
+    }
+   ],
+   "quality": {
+    "gpuFramesParsed": [
+     "t_6.23",
+     "y_8.00",
+     "y_7.85"
+    ],
+    "cpuFramesParsed": [
+     "t_42.34",
+     "b2_42.34"
+    ],
+    "memoryFramesParsed": [
+     "t_29.34"
+    ],
+    "gpuLayout": {
+     "modern": true,
+     "nCh": 4
+    },
+    "cpuLayout": {
+     "nCh": 4
+    },
+    "memoryLayout": {
+     "nCh": 3
+    },
+    "conflicts": [],
+    "segments": [
+     {
+      "start": 0.4,
+      "end": 2.47,
+      "type": "short"
+     },
+     {
+      "start": 2.92,
+      "end": 4.2,
+      "type": "short"
+     },
+     {
+      "start": 4.35,
+      "end": 8.1,
+      "type": "gpu"
+     },
+     {
+      "start": 8.75,
+      "end": 10.07,
+      "type": "short"
+     },
+     {
+      "start": 10.22,
+      "end": 16.67,
+      "type": "other"
+     },
+     {
+      "start": 18.12,
+      "end": 24.4,
+      "type": "other"
+     },
+     {
+      "start": 25.05,
+      "end": 33.63,
+      "type": "memory"
+     },
+     {
+      "start": 35.02,
+      "end": 38.73,
+      "type": "memory"
+     },
+     {
+      "start": 40.15,
+      "end": 44.53,
+      "type": "cpu"
+     },
+     {
+      "start": 45.12,
+      "end": 49.9,
+      "type": "fish"
+     },
+     {
+      "start": 52.05,
+      "end": 54.13,
+      "type": "short"
+     },
+     {
+      "start": 55.08,
+      "end": 57.5,
+      "type": "short"
+     },
+     {
+      "start": 57.68,
+      "end": 59.97,
+      "type": "short"
+     }
+    ],
+    "ocrCalls": 15,
+    "seconds": 14
    }
   }
  }
